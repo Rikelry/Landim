@@ -1,0 +1,6 @@
+# List of source files containing translatable strings.
+# Please keep this file sorted alphabetically.
+data/io.github.Rikelry.Landim.desktop.in
+data/io.github.Rikelry.Landim.metainfo.xml.in
+data/io.github.Rikelry.Landim.gschema.xml
+src/window.ui

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Landim
+Exec=landim
+Icon=io.github.Rikelry.Landim
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true
